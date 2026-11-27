@@ -1,0 +1,12 @@
+{
+  "id": "{5B0DEBC9-2207-4349-A695-DCD264A12928}",
+  "author": "OCPP Abrechnung",
+  "name": "OCPP Abrechnung",
+  "url": "",
+  "compatibility": {
+    "version": "9.0"
+  },
+  "version": "0.1",
+  "build": 1,
+  "date": 1795797587
+}
