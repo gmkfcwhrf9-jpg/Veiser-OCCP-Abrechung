@@ -1,0 +1,15 @@
+{
+  "id": "{47010774-C9C6-42B2-A6D6-03C2B7F76404}",
+  "name": "OCPP Abrechnung",
+  "type": 3,
+  "vendor": "Veiser",
+  "aliases": [
+    "Veiser-OCPP-Abrechnung",
+    "OCPP Abrechnungsmanager"
+  ],
+  "parentRequirements": [],
+  "childRequirements": [],
+  "implemented": [],
+  "prefix": "OAB",
+  "url": ""
+}
