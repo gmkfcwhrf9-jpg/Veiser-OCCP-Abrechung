@@ -1,0 +1,123 @@
+{
+  "elements": [
+    {
+      "type": "Label",
+      "caption": "Testbetrieb: Zuerst Zentralinstanz wählen und Ladepunkte prüfen. Alte Automationen erst zur Umstellung deaktivieren."
+    },
+    {
+      "type": "SelectInstance",
+      "name": "Central",
+      "caption": "OCPP-Zentralinstanz (0 = automatisch bei eindeutigem Treffer)"
+    },
+    {
+      "type": "CheckBox",
+      "name": "Recording",
+      "caption": "Ladevorgänge erfassen"
+    },
+    {
+      "type": "CheckBox",
+      "name": "Management",
+      "caption": "RFID- und Gruppenbearbeitung in der Kachel erlauben"
+    },
+    {
+      "type": "Label",
+      "caption": "Abrechnung / Versand"
+    },
+    {
+      "type": "SelectInstance",
+      "name": "SMTP",
+      "caption": "SMTP-Instanz"
+    },
+    {
+      "type": "ValidationTextBox",
+      "name": "Accounting",
+      "caption": "E-Mail Buchhaltung"
+    },
+    {
+      "type": "CheckBox",
+      "name": "AutoMail",
+      "caption": "Automatischen Monatsversand aktivieren"
+    },
+    {
+      "type": "ValidationTextBox",
+      "name": "AutoFrom",
+      "caption": "Erster Abrechnungsmonat YYYY-MM (leer = laufender Monat beim ersten Einschalten)"
+    },
+    {
+      "type": "NumberSpinner",
+      "name": "Day",
+      "caption": "Versandtag im Folgemonat",
+      "minimum": 1,
+      "maximum": 31
+    },
+    {
+      "type": "NumberSpinner",
+      "name": "Hour",
+      "caption": "Stunde (0–23)",
+      "minimum": 0,
+      "maximum": 23
+    },
+    {
+      "type": "NumberSpinner",
+      "name": "Minute",
+      "caption": "Minute (0–59)",
+      "minimum": 0,
+      "maximum": 59
+    },
+    {
+      "type": "Label",
+      "caption": "Optional: Manuelle Zuordnung als JSON (siehe README). Automatische Erkennung bleibt aktiv."
+    },
+    {
+      "type": "ValidationTextBox",
+      "name": "ManualMap",
+      "caption": "Manuelle Ladepunkt-Zuordnung (JSON)"
+    },
+    {
+      "type": "Label",
+      "caption": "Einmalige Altdatenübernahme: alte Variablen wählen. Nur bei deaktivierter Erfassung und deaktivierten Alt-Automationen importieren."
+    },
+    {
+      "type": "SelectVariable",
+      "name": "OldSessions",
+      "caption": "Abgeschlossene Ladungen"
+    },
+    {
+      "type": "SelectVariable",
+      "name": "OldActive",
+      "caption": "Aktive Ladungen (optional)"
+    },
+    {
+      "type": "SelectVariable",
+      "name": "OldGroups",
+      "caption": "Exportgruppen"
+    },
+    {
+      "type": "SelectVariable",
+      "name": "OldCounters",
+      "caption": "Lade-ID-Zähler"
+    }
+  ],
+  "actions": [
+    {
+      "type": "Button",
+      "caption": "Erkennung neu starten",
+      "onClick": "OAB_Refresh($id);"
+    },
+    {
+      "type": "Button",
+      "caption": "Diagnose anzeigen",
+      "onClick": "echo OAB_Diagnostics($id);"
+    },
+    {
+      "type": "Button",
+      "caption": "Altdaten prüfen (ohne Änderungen)",
+      "onClick": "echo OAB_ImportLegacy($id, false);"
+    },
+    {
+      "type": "Button",
+      "caption": "Altdaten übernehmen",
+      "onClick": "echo OAB_ImportLegacy($id, true);"
+    }
+  ]
+}
